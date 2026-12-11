@@ -308,7 +308,7 @@
   - !type:GroupLoadoutEffect
     proto: EffectSpeciesVox
   equipment:
-    mask: ClothingMaskBreath
+    mask: ClothingMaskVoxTrochar # Triad: ClothingMaskBreath -> ClothingMaskVoxTrochar
 
 - type: loadout
   id: LoadoutSpeciesBreathToolMedical
@@ -316,7 +316,7 @@
   - !type:GroupLoadoutEffect
     proto: EffectSpeciesVox
   equipment:
-    mask: ClothingMaskBreathMedical
+    mask: ClothingMaskVoxTrochar # Triad: ClothingMaskBreathMedical -> ClothingMaskVoxTrochar
 
 - type: loadout
   id: LoadoutSpeciesBreathToolSecurity
